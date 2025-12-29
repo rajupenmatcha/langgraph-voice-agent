@@ -1,0 +1,14 @@
+langgraph>=0.2.0
+langchain>=0.3.0
+langchain-openai>=0.2.0
+langchain-community>=0.3.0
+
+openai>=1.52.0
+duckduckgo-search>=6.1.4
+ddgs
+
+python-dotenv>=1.0.1
+
+sounddevice>=0.4.6
+scipy>=1.10.0        # needed for scipy.io.wavfile
+simpleaudio>=1.0.0
